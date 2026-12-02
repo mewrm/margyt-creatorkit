@@ -1,0 +1,11 @@
+{
+  "id": "mewrm.creatorkit",
+  "name": "Creator Kit",
+  "name_ru": "Набор креатора",
+  "version": "2.0.0",
+  "author": "mewrm",
+  "description": "Hashtag cheat sheet for creators: 500+ hashtags in 25 groups (FYP, viral, RU, accessibility and more), search, own sets. The # button and the sheet follow your margy t style (Material 3, Liquid Glass, Fluent), theme and accent.",
+  "description_ru": "Шпаргалка хештегов для креаторов: больше 500 хештегов в 25 группах (FYP, вирусное, РФ, доступность и другие), поиск, свои наборы. Кнопка # и окно подстраиваются под стиль margy t (Material 3, Liquid Glass, Fluent), тему и цвет.",
+  "entry": "cat.mewrm.creatorkit.CreatorKit",
+  "min_api": 1
+}
