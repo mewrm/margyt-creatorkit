@@ -30,5 +30,12 @@ final class Tags {
         {"🏙️ Жизнь и влоги", "#лайфстайл #влог #влоги #деньизжизни #повседневность #жизнь #будни #утро #рутина #lifestyle #vlog #dayinmylife #life #routine #morningroutine #weekendvibes #minivlog #студент #работа #переезд #жизньблогера"},
         {"❤️ Отношения", "#любовь #отношения #пары #парочка #дружба #семья #свидание #сердце #love #relationship #couple #couplegoals #bestfriends #family #relationshipgoals #crush #romantic #мама #дети #подруги #друзья"},
         {"🎄 Новый год", "#новыйгод #новыйгод2027 #нг #нг2027 #зима #ёлка #праздник #подарки #снег #настроениеновыйгод #christmas #newyear #newyear2027 #winter #holiday #xmas #gift #santa #снегопад #каникулы #дедмороз"},
+        {"🎓 Учёба и школа", "#учёба #школа #студент #универ #егэ #огэ #экзамены #домашка #лайфхакидляучёбы #репетитор #учитель #конспекты #study #studytok #studywithme #student #school #college #exam #homework #notes #productivity"},
+        {"🧘 Мотивация и психология", "#мотивация #саморазвитие #психология #мысли #цитаты #успех #цели #привычки #продуктивность #спокойствие #осознанность #дисциплина #mindset #motivation #selfimprovement #psychology #selfcare #growth #discipline #habits #goals #inspiration"},
+        {"🏡 Дом и интерьер", "#дом #интерьер #ремонт #уют #дизайнинтерьера #квартира #организация #уборка #идеидлядома #хранение #комната #мечтаквартира #homedecor #interior #interiordesign #cleaning #homeorganization #roomtour #apartment #diyhome #ikea"},
+        {"🎬 Кино, книги, аниме", "#кино #фильмы #сериалы #рекомендациифильмов #обзорфильма #шоу #актёры #мультфильмы #аниме #книги #чтение #обзоркниг #movies #film #tvshows #series #netflix #movietok #anime #cinema #booktok #bookrecommendations"},
+        {"⚽ Футбол и матчи", "#футбол #футболтикток #матч #гол #лигачемпионов #рпл #футболист #болельщик #футбольныемоменты #football #soccer #goals #championsleague #premierleague #messi #ronaldo #fifa #eafc #worldcup #fanzone #sportstiktok"},
+        {"🎉 Праздники и события", "#деньрождения #деньрождения2026 #8марта #23февраля #деньвлюблённых #хэллоуин #пасха #выпускной #свадьба #подарок #сюрприз #вечеринка #birthday #valentine #halloween #wedding #graduation #party #surprise #celebration"},
+        {"🌍 Global (EN)", "#foryou #fyp #viral #trending #tiktok #explorepage #fypage #viralvideo #trend #entertainment #content #creator #learnontiktok #duet #stitch #pov #storytime #relatable #aesthetic #lifestyle #daily #fun"},
     };
 }
